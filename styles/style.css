@@ -1,0 +1,360 @@
+/* Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+
+/* Global Styles */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+/* Font Utility Classes */
+.font-light{
+    font-weight: 300;
+}
+
+.font-regular{
+    font-weight: 400;
+}
+
+.font-bold{
+    font-weight: 700;
+}
+
+.font-black{
+    font-weight: 900;
+}
+
+.font-italic{
+    font-style: italic;
+}
+
+
+/*shared style */
+
+header{
+    max-width: 1920px;
+    background-color: rgba(229, 84, 115, 0.1);
+    margin: 0 auto;
+    
+}
+
+main{
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+section{
+    margin: 128px 240px;
+}
+
+footer{
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+.text-align{
+    text-align: center;
+}
+
+.color{
+    color:#E55473;
+}
+
+
+/* header style section */
+
+.banner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px 240px;
+    gap: 94px;
+
+}
+
+
+
+.banner-content{
+    max-width: 708px;
+}
+
+.banner-title{
+    font-weight: bolder;
+    font-size: 5rem;
+    color: #272727;
+    margin-bottom: 32px;
+}
+
+.banner-description{
+    font-weight: 400;
+    font-size: 1.2rem;
+    color: rgba(39, 39, 39, 0.6);
+    margin-bottom: 32px;
+}
+
+.btn-primary{
+    font-weight: bold;
+    font-size: 1.4rem;
+    color: #FFFFFF;
+    background-color: #E55473;
+    padding: 20px 43px;
+    border: none;
+    border-radius:8px;
+}
+
+.banner-image{
+    width: 655px;
+}
+
+/* main style section */
+
+/* flower section style */
+
+.flower{
+    max-width: 1440px;
+}
+
+.flower-title{
+    font-weight: bolder;
+    font-size: 2.5rem;
+    margin-bottom: 24px;
+}
+
+.flower-description{
+    font-weight: 400;
+    font-size: 1.1rem;
+    color: rgba(39, 39, 39, 0.6);
+}
+
+.flower-contentainer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 48px;
+
+}
+
+.flowertree{
+    text-align: center;
+}
+
+.flower-card-1,.flower-card-2,.flower-card-3{
+    height: 464px;
+    border-radius: 300px 300px 0px 0px; 
+    display: flex;
+    justify-content: center;
+    
+}
+
+
+.flower-card-1{
+    background-color: rgba(167, 33, 98, 0.15);
+    padding: 110px 78px 0px 76px;
+}
+
+.flower-card-2{
+    background-color: rgba(5, 151, 160, 0.15);
+    padding: 117px 47px 51px 47px;
+}
+.flower-card-3{
+    background-color: rgba(71, 125, 17, 0.15);
+    padding: 67px 75px 0px 75px;
+}
+
+.flowertree-pic-1{
+    max-width: 310px;
+}
+
+.flowertree-pic-2{
+     max-width: 370px;
+}
+.flowertree-pic-3{
+    max-width: 314px;
+}
+
+.learn{
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #272727;
+    text-decoration: underline;
+    margin-top: 32px;
+}
+
+
+/* helpline section style */
+
+.helpline{
+    max-width: 1440px;
+    background-color: rgba(39, 39, 39, 0.05);
+}
+
+.helpline-element{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 87px 175px;
+}
+
+.helplinesupport{
+    max-width: 1019px;
+
+}
+
+.support-description{
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: rgba(39, 39, 39, 0.8);
+    margin-top: 24px;
+}
+
+
+/* discount section style */
+
+.discount{
+    max-width: 1920px;
+    margin: 0 auto;
+    background-color: rgba(229, 84, 115, 0.05);
+}
+.discount-element{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 186px;
+    padding: 100px 429px 100px 395px;
+
+}
+
+.discount-content{
+    max-width: 594px;
+    text-align: center;
+}
+
+.discount-title{
+    font-weight: bolder;
+    font-size: 2.5rem;
+    margin-bottom: 24px;
+}
+
+.discount-description{
+    font-weight: 400;
+    font-size: 1.1rem;
+    color: rgba(39, 39, 39, 0.6);
+    margin-bottom: 2rem;
+}
+
+.discountflower-pic{
+    width: 318px; 
+}
+
+/* flower deal section style */
+
+.flower-deal{
+    max-width: 1440px;
+}
+
+.flowerimage-title{
+    font-weight: bolder;
+    font-size: 2.5rem;
+    color: #272727;
+    margin-bottom: 24px;
+}
+
+
+.flowerimage-content{
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 24px;
+    margin-top: 48px;
+}
+
+/* subscribe section */
+
+.sub-deal{
+    max-width: 1440px;
+    background-image: url('../Flower Asset/Rectangle 9.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+
+.subscribe-content{
+    padding: 122px 287px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+}
+
+.sub-title{
+    font-weight:bolder;
+    font-size: 2.5rem;
+    color: #272727;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.sub-description{
+    font-weight: 400;
+    font-size: 1.1rem;
+    color: rgba(39, 39, 39, 0.6);
+    text-align: center;
+    margin-bottom: 48px;
+    
+}
+
+.subscripe-field{
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+
+}
+
+.input-field{
+    font-weight: 400;
+    font-size: 1rem;
+    color: rgba(39, 39, 39, 0.6);
+    padding: 23px 513px 22px 22px;
+    border: none;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+}
+
+/* footer dection style */
+
+.footer-column{
+    max-width: 1920px;
+
+}
+
+.footer-content{
+    text-align: center;
+    background-color: #111010;
+    padding: 128px 649px;
+}
+
+.footer-title{
+    font-weight: bolder;
+    font-size: 3rem;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+.footer-description{
+    font-weight: 400;
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 32px;
+}
+
+.footer-year{
+    font-weight: 400;
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+
